@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//year-end-awards//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026 연말 시상식·가요제
+BEGIN:VEVENT
+UID:sbs-drama-awards-2026@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[SBS TV] SBS 연기대상 시각 미정
+DESCRIPTION:2026 SBS 연기대상 / 시각 미정 SBS TV / MC 신동엽·
+ 표지훈·전소영 / 미정 / 확인 수준: 미정 / 방송 전 편성
+ 표를 확인하세요.\n방송 시각은 당일 편성표에서 10~20분 
+ 달라질 수 있어요.\n출처: SBS 뉴스 — 31일 개최·3MC / 뉴
+ 시스 — 31일 생방송\n확인: 2026-12-11
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//year-end-awards//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026 연말 시상식·가요제
+BEGIN:VEVENT
+UID:kbs-song-festival-2026@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART:20261218T100000Z
+DTEND:20261218T130000Z
+SUMMARY:[KBS 2TV] KBS 가요대축제 19:00
+DESCRIPTION:2026 KBS 가요대축제 글로벌 페스티벌 / 19:00 KBS 2TV
+  / MC 추영우·방지민 / KBS아레나 / 확인 수준: 방송사 발
+ 표 / 방송 전 편성표를 확인하세요.\n방송 시각은 당일 
+ 편성표에서 10~20분 달라질 수 있어요.\n출처: KBS연예 — 
+ 추영우·방지민 MC 발탁 / 엔터브리프 — 라인업 28팀·방
+ 송시간 정리(12/9 갱신)\n확인: 2026-12-11
+LOCATION:KBS아레나
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30분 뒤 KBS 가요대축제
+END:VALARM
+END:VEVENT
+END:VCALENDAR

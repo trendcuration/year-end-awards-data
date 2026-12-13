@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//year-end-awards//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026 연말 시상식·가요제
+BEGIN:VEVENT
+UID:sbs-ent-awards-2026@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[SBS TV] SBS 연예대상 시각 미정
+DESCRIPTION:2026 SBS 연예대상 / 시각 미정 SBS TV / MC 전현무·
+ 차태현·주우재 / 상암 SBS 프리즘타워 / 확인 수준: 미정 
+ / 방송 전 편성표를 확인하세요.\n방송 시각은 당일 편성
+ 표에서 10~20분 달라질 수 있어요.\n출처: 뉴스핌 — 3MC 확
+ 정·30일 생방송 / 스타뉴스 — 상암 SBS 프리즘타워 생방
+ 송\n확인: 2026-12-11
+LOCATION:상암 SBS 프리즘타워
+END:VEVENT
+END:VCALENDAR

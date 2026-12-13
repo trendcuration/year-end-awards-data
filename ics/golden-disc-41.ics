@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//year-end-awards//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026 연말 시상식·가요제
+BEGIN:VEVENT
+UID:golden-disc-41@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART:20270109T110000Z
+DTEND:20270109T140000Z
+SUMMARY:골든디스크 20:00
+DESCRIPTION:제41회 골든디스크어워즈 / 20:00 채널 미정 / MC 
+ 성시경·문가영 / 베트남 하노이 VEC 야외 특설무대 / 확
+ 인 수준: 방송사 발표 / 방송 전 편성표를 확인하세요.\n
+ 방송 시각은 당일 편성표에서 10~20분 달라질 수 있어요.\
+ n출처: 골든디스크어워즈 공식 — 2027-01-09~10\, 하노이 VEC
+ \, 20:00 / 전자신문 — MC 성시경·문가영\, 1차 라인업\n확
+ 인: 2026-12-11
+LOCATION:베트남 하노이 VEC 야외 특설무대
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30분 뒤 골든디스크
+END:VALARM
+END:VEVENT
+END:VCALENDAR

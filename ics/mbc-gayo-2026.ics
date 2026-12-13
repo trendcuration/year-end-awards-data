@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//year-end-awards//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026 연말 시상식·가요제
+BEGIN:VEVENT
+UID:mbc-gayo-2026@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART:20261231T115000Z
+DTEND:20261231T155000Z
+SUMMARY:[MBC TV] MBC 가요대제전 20:50
+DESCRIPTION:2026 MBC 가요대제전 : 샤라웃 / 20:50 MBC TV / MC 민호
+ ·카리나·도훈 / 미정 / 확인 수준: 방송사 발표 / 방송 
+ 전 편성표를 확인하세요.\n방송 시각은 당일 편성표에서
+  10~20분 달라질 수 있어요.\n출처: iMBC 연예 — 민호·카리
+ 나·도훈 MC\, 31일 20:50 / 연말 가요제 3사 안내(영문) — 
+ 장소 미발표 명시\n확인: 2026-12-11
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30분 뒤 MBC 가요대제전
+END:VALARM
+END:VEVENT
+END:VCALENDAR

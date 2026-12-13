@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//year-end-awards//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026 연말 시상식·가요제
+BEGIN:VEVENT
+UID:mbc-ent-awards-2026@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART:20261229T115000Z
+DTEND:20261229T151000Z
+SUMMARY:[MBC TV] MBC 방송연예대상 20:50
+DESCRIPTION:2026 MBC 방송연예대상 / 20:50 MBC TV / MC 전현무·장
+ 도연·미나미 / 상암 MBC 미디어센터 공개홀 / 확인 수준: 
+ 방송사 발표 / 방송 전 편성표를 확인하세요.\n방송 시각
+ 은 당일 편성표에서 10~20분 달라질 수 있어요.\n출처: iMBC
+  연예 — 12/29 20:50\, 3MC / 연합뉴스 — MC 확정\n확인: 2026-1
+ 2-11
+LOCATION:상암 MBC 미디어센터 공개홀
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30분 뒤 MBC 방송연예대상
+END:VALARM
+END:VEVENT
+END:VCALENDAR

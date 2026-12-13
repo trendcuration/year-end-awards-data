@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//year-end-awards//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026 연말 시상식·가요제
+BEGIN:VEVENT
+UID:kbs-musicbank-japan-day2@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART:20261230T113000Z
+DTEND:20261230T142000Z
+SUMMARY:[KBS 2TV] 뮤뱅 글로벌 D2 20:30
+DESCRIPTION:2026 뮤직뱅크 글로벌 페스티벌 인 재팬 — DAY 2 (
+ 녹화 방송) / 20:30 KBS 2TV / MC 김재원·장원영 / 도쿄 MUFG 스
+ 타디움(공연) / 확인 수준: 보도 기준 / 방송 전 편성표를
+  확인하세요.\n방송 시각은 당일 편성표에서 10~20분 달라
+ 질 수 있어요.\n출처: KBS World(일본) — DAY2 편성 / 연말 가
+ 요제 3사 안내(영문)\n확인: 2026-12-11
+LOCATION:도쿄 MUFG 스타디움(공연)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30분 뒤 뮤뱅 글로벌 D2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mbc-drama-awards-2026@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART:20261230T115000Z
+DTEND:20261230T151000Z
+SUMMARY:[MBC TV] MBC 연기대상 20:50
+DESCRIPTION:2026 MBC 연기대상 / 20:50 MBC TV / MC 김성주·이세영 
+ / 상암 MBC 미디어센터 공개홀 / 확인 수준: 보도 기준 / 
+ 방송 전 편성표를 확인하세요.\n방송 시각은 당일 편성
+ 표에서 10~20분 달라질 수 있어요.\n출처: iMBC 연예 — 김
+ 성주·이세영 MC\, 12/30 / 스포츠동아 — 12/30 방송\n확인: 2
+ 026-12-11
+LOCATION:상암 MBC 미디어센터 공개홀
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30분 뒤 MBC 연기대상
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sbs-ent-awards-2026@year-end-awards-2026
+DTSTAMP:20261213T231727Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[SBS TV] SBS 연예대상 시각 미정
+DESCRIPTION:2026 SBS 연예대상 / 시각 미정 SBS TV / MC 전현무·
+ 차태현·주우재 / 상암 SBS 프리즘타워 / 확인 수준: 미정 
+ / 방송 전 편성표를 확인하세요.\n방송 시각은 당일 편성
+ 표에서 10~20분 달라질 수 있어요.\n출처: 뉴스핌 — 3MC 확
+ 정·30일 생방송 / 스타뉴스 — 상암 SBS 프리즘타워 생방
+ 송\n확인: 2026-12-11
+LOCATION:상암 SBS 프리즘타워
+END:VEVENT
+END:VCALENDAR
